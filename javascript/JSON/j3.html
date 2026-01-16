@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+         window.onload = function(){
+            const jsArray = ["rob","mob","job","bob","hoh"] 
+            const jsonArray = JSON.stringify(jsArray)
+            // json.strigify convert javascript to json
+            document.getElementById("json").innerHTML = jsonArray
+        }
+    </script>
+</head>
+<body>
+    <h1>converting javascript array to json string</h1>
+    <h1 style="color: blue;">
+    LIst of friends  : <span style="color: red;" id="json"></span></h1>
+</body>
+</html>

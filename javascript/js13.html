@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 style="text-align: center"; id = "abc" ></h1>
+    <h2 style="text-align: center"; id = "xyz" ></h1>
+    <script>
+        var str="COMPACT COMPUTER INSTITUTE"
+        document.getElementById("abc").innerHTML =str
+
+         function banner(){
+           // alert(str.lenght)
+            ch=str.charAt(0)
+            // alert(ch)
+            str = str.substring(1,str.length)
+            // alert(str)
+            str=str+ch
+            document.getElementById("abc").innerHTML = str
+            setTimeout("banner()",100)
+                 }
+         banner()
+
+         str1 = "full stack development"
+         document.getElementById("xyz").innerHTML = str1
+
+         function banner2(){
+            l=str1.length
+           
+            ch=str1.charAt(str1.length-1)
+            
+            str1 = str1.substring(0,str1.length-1)
+            
+            str1=ch+str1
+            document.getElementById("xyz").innerHTML = str1
+            setTimeout("banner2()",100)
+                 }
+             banner2()
+
+    </script>
+</body>
+</html>

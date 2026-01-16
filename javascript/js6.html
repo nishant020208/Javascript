@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script>
+function bothopen(){
+    document.getElementById("eyecheck").src="images/bothopen.jpg"
+}
+function leftclose(){
+    document.getElementById("eyecheck").src="images/leftclose.jpg"
+}
+function rightclose(){
+    document.getElementById("eyecheck").src="images/rightclose.jpg"
+}
+function bothclose(){
+    document.getElementById("eyecheck").src="images/bothclose.jpg"
+}
+    </script>
+    <title>Document</title>
+</head>
+<body>
+    <h1>Dynamic Eye Check</h1>
+    <div style="margin-left: 400px;">
+        <button onmouseover="bothopen()">both open</button>
+        <button onmouseover="leftclose()">left close</button>
+        <button onmouseover="rightclose()">right close</button>
+        <button onmouseover="bothclose()">both close</button>
+        <br>
+        <img id="eyecheck" src="images/bothopen.jpg" width="400px">
+    </div>
+   
+    
+</body>
+</html>

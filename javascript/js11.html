@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <script>
+        function front()
+        {
+            document.getElementById("m").src = "images/frontside.jpg"
+            document.getElementById("mydiv").style.color = "red"
+
+        }
+        function back()
+        {
+            document.getElementById("m").src = "images/backside.jpg"
+            document.getElementById("mydiv").style.color = "gray"
+        }
+        </script>
+    </head>
+    <body>
+        <input type="button" value="Front side" onclick="front()">
+        <input type="button" value="Back side" onclick="back()">
+        <br>
+        <img src="" alt="" id="m">
+        <div id="mydiv" style="font-size: 30px;color: blue;"></div>
+    </body>
+</html>

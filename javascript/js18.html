@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function checkid()
+        {
+            var val= document.getElementById("tid").value
+            var lblid = document.getElementById("lblid")
+            var iid = document.getElementById("imgid")
+            var patid = "^[A-Z]{1}[0-9]{2}$"
+            var regid = new RegExp(patid)
+
+        if(regid.test(val))
+        {
+            lblid.style.color = "green"
+            lblid.innerText = "your id is " + val
+            iid.src = "images/greendot.jpg"
+        }
+        else{
+            lblid.style.color = "red"
+            lblid.innerText = "plz enter your valid id"
+            iid.src = "images/reddot.jpg"
+        } 
+        }
+    
+    function checkname()
+        {
+            var l= document.getElementById("tname").value
+            var lblname= document.getElementById("lblname")
+            var iname = document.getElementById("imgname")
+            var patname= "^[A-Z a-z]{3,15}$" // range is 
+            
+            var regname = new RegExp(patname)
+
+        if(regname.test(l))
+        {
+            lblname.style.color = "green"
+            lblname.innerText = "your name  is "+ l
+            iname.src = "images/greendot.jpg"
+        }
+        else{
+            lblname.style.color = "red"
+            lblname.innerText = "invalid name"
+            iname.src = "images/reddot.jpg"
+        } 
+        }
+        function checkphone()
+        {
+            var p= document.getElementById("tphone").value
+            var lblphone= document.getElementById("lblphone")
+            var iphone = document.getElementById("imgphone")
+            var patphone= "^[6-9]{1}[0-9]{9}$" // range is 
+            
+            var regphone = new RegExp(patphone)
+
+        if(regphone.test(p))
+        {
+            lblphone.style.color = "green"
+            lblphone.innerText = "your phone  is "+ p
+            iphone.src = "images/greendot.jpg"
+        }
+        else{
+            lblphone.style.color = "red"
+            lblphone.innerText = "invalid phone"
+            iphone.src = "images/reddot.jpg"
+        } 
+        }
+        function checkage()
+        {
+            var g= document.getElementById("tage").value
+            var lblage= document.getElementById("lblage")
+            var iage = document.getElementById("imgage")
+            var patage= "^[0-9]{1,2}$" // range is 
+            
+            var regage = new RegExp(patage)
+
+        if(regage.test(g))
+        {
+            lblage.style.color = "green"
+            lblage.innerText = "your age  is "+ g
+            iage.src = "images/greendot.jpg"
+        }
+        else{
+            lblage.style.color = "red"
+            lblage.innerText = "invalid age"
+            iage.src = "images/reddot.jpg"
+        } 
+        }
+        function checkemail()
+        {
+            var e= document.getElementById("temail").value
+            var lblemail= document.getElementById("lblemail")
+            var iemail= document.getElementById("imgemail")
+            var patemail= "^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)$" // range is 
+            
+            var regemail = new RegExp(patemail)
+
+        if(regemail.test(e))
+        {
+            lblemail.style.color = "green"
+            lblemail.innerText = "your email  is "+ e
+            iemail.src = "images/greendot.jpg"
+        }
+        else{
+            lblemail.style.color = "red"
+            lblemail.innerText = "invalid age"
+            iemail.src = "images/reddot.jpg"
+        } 
+    }
+    function checkpass()
+        {
+            var p= document.getElementById("tpass").value
+            var lblpass= document.getElementById("lblpass")
+            var ipass= document.getElementById("imgpass")
+          
+
+        if(p!=0)
+        {
+            lblpass.style.color = "green"
+            lblpass.innerText = "your pass  is "+ p
+            ipass.src = "images/greendot.jpg"
+        }
+        else
+        {
+            lblpass.style.color = "red"
+            lblpass.innerText = "invalipass"
+            ipass.src = "images/reddot.jpg"
+        } 
+    }
+    function checkcpass()
+        {
+            var p= document.getElementById("tpass").value
+            var pp= document.getElementById("tcpass").value
+            var lblcpass= document.getElementById("lblcpass")
+            var icpass= document.getElementById("imgcpass")
+          
+
+        if(pp==document.getElementById("tpass").value)
+        {
+            lblcpass.style.color = "green"
+            lblcpass.innerText = "your pass  is "+ pp
+            icpass.src = "images/greendot.jpg"
+        }
+        else
+        {
+            lblcpass.style.color = "red"
+            lblcpass.innerText = "conform pass does not match"
+            icpass.src = "images/reddot.jpg"
+        } 
+    }
+
+
+    </script>
+</head>
+<body>
+    <table>
+        <tr>
+            <td>ID</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tid" onblur="checkid()">
+            </td>
+            <td >
+                <img src="images/reddot.jpg" alt="" id="imgid" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblid" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>Name</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tname" onblur="checkname()">
+            </td>
+            <td >
+                <img src="images/reddot.jpg" alt="" id="imgname" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblname" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>phone</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tphone" onblur="checkphone()">
+            </td>
+            <td >
+                <img src="images/reddot.jpg" alt="" id="imgphone" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblphone" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>age</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tage" onblur="checkage()">
+            </td>
+            <td>
+                <img src="images/reddot.jpg" alt="" id="imgage" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblage" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>email</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="temail" onblur="checkemail()">
+            </td>
+            <td>
+                <img src="images/reddot.jpg" alt="" id="imgemail" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblemail" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>pass</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tpass" onblur="checkpass()">
+            </td>
+            <td>
+                <img src="images/reddot.jpg" alt="" id="imgpass" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblpass" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+        <tr>
+            <td>cpass</td>
+            <td>:</td>
+            <td>
+                <input type="text" id="tcpass" onblur="checkcpass()">
+            </td>
+            <td>
+                <img src="images/reddot.jpg" alt="" id="imgcpass" width="30px" height="40px">
+            </td>
+            <td>
+                <label id="lblcpass" style="color: blue;">Validate here...</label>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

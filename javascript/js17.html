@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function checkid()
+        {
+            var val=document.getElementById('tid').value
+            if(val==0){
+            alert("plz enter your id ")
+            }
+            else{  
+            alert("your id is : "+val)
+            }
+        }
+       
+    </script>
+</head>
+<body>
+    ID : <input type="text" id="tid"style="font-size: 30px;" autofocus onblur="checkid()">
+</body>
+</html>

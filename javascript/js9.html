@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function mousedown()
+        {
+            document.getElementById("mydiv").style.color = "red"
+            document.getElementById("mydiv").style.fontSize = "150px"
+        }
+        function mouseUp()
+        {
+            document.getElementById("mydiv").style.color = "blue"
+            document.getElementById("mydiv").style.fontSize = "50px"
+            
+        }
+    </script>
+</head>
+<body>
+    <div id="mydiv" onmousedown="mousedown()" onmouseup="mouseUp()">click me...</div>
+</body>
+</html>

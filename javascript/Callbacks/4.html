@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div style="font-size: 100px; color: crimson;
+    margin-left: 400px; " id="mydiv"></div>
+    <div style="font-size: 100px; color: yellow;
+    margin-left: 100px; " id="mydiv1"></div>
+
+    <script>
+        var t= 3
+        function examtimer(){
+            if(t>=1)
+                {
+                  document.getElementById("mydiv").innerHTML = t;
+                  t= t-1;
+                }
+                else
+                {
+              document.getElementById("mydiv").innerHTML = '';     
+             document.getElementById("mydiv1").innerHTML = "EXAM ARE ONLINE";
+                }
+        }
+
+        //setTimeout (examtimer,3000);
+        setInterval(examtimer,1000); 
+    </script>
+</body>
+</html>

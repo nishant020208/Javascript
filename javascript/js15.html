@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <script>
+        function change(disp)
+        {
+            if(disp == "show")
+            {
+              //alert("you chose yes button")     
+              document.getElementById("mycola").style.display="block"  
+              //block = display          
+            }
+            else if(disp == "hide")
+            {
+               // alert("you chose no button") 
+                document.getElementById("mycola").style.display="none" 
+                 //none = hide
+              
+            }    
+        }
+      
+        
+        </script>
+</head>
+<body style="background-color: black; color: tomato;">
+    <h1>MANAN SEE ADVERTISMENT</h1>
+    <input type="radio" name="1" checked id="2" onclick="change('show')"> 
+    <label for="2">YES</label>
+    <input type="radio" name="1" id="3" onclick="change('hide')">
+    <label for="3">NO</label>
+    <br><br>
+    <img src="images/bottle.jpg" id="mycola">
+</body>
+</html>

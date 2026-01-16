@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function add()
+        {
+            var x = document.getElementById("1num").value
+            var y = document.getElementById("2num").value
+            var z = parseInt(x)+ parseInt(y)
+       
+        document.getElementById("mydiv").innerHTML = z
+        }  
+        function sub()
+        {
+            var x = document.getElementById("1num").value
+            var y = document.getElementById("2num").value
+            var z = parseInt(x)- parseInt(y)
+       
+        document.getElementById("mydiv").innerHTML = z
+        }  
+        function mul()
+        {
+            var x = document.getElementById("1num").value
+            var y = document.getElementById("2num").value
+            var z = parseInt(x)*parseInt(y)
+       
+        document.getElementById("mydiv").innerHTML = z
+        }  
+        function div()
+        {
+            var x = document.getElementById("1num").value
+            var y = document.getElementById("2num").value
+            var z = parseInt(x)/parseInt(y)
+       
+        document.getElementById("mydiv").innerHTML = z
+        }  
+        </script>
+    <title>NUMBERS</title>
+</head>
+<body>
+    ENTER A 1 NUMBER : <input type="text" id="1num">
+   
+    ENTER A 2 NUMBER : <input type="text" id="2num">
+
+
+    <br>
+
+    <input type="button" value="ADD" style="background-color: aquamarine;" onclick="add()">
+    <input type="button" value="SUB" style="background-color: rgb(255, 7, 7);" onclick="sub()">
+    <input type="button" value="MUL" style="background-color: rgb(9, 255, 0);" onclick="mul()">
+    <input type="button" value="DIV" style="background-color: rgb(25, 0, 255);" onclick="div()">
+    <br><br>
+    <div id="mydiv" style="color: cadetblue; font-size: 150px;"></div>
+</body>
+</html>

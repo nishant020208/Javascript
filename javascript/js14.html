@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function curTime(){
+            var t = new Date()
+            document.getElementById("ct").innerHTML = t
+            alert("notime....")
+            var curTime = 1000
+            setTimeout("curTime()",refresh)
+        }
+    </script>
+</head>
+<body onload="curTime()">
+    <span id  ="ct"></span>
+
+</body>
+</html>

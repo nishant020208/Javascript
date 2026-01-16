@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>CALL BACK FUNCTION</h1>
+    <div style="font-size: 400px; color: orange; " id="mydiv"></div>
+
+    <script>
+        function show(total){
+            document.getElementById("mydiv").innerHTML = total
+
+        }
+        function add(num1,num2,callbackfun)
+        {
+            var num = num1 + num2;
+            callbackfun(num)
+        }
+
+        add(15,15,show)
+    </script>
+</body>
+</html>

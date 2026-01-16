@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+         window.onload = function(){
+            const jsonArray = '["India","Canada","England","Usa"]' 
+            document.getElementById("json").innerHTML = jsonArray
+            // json.parse convert json to javascriptx 
+
+            const jsArray = JSON.parse(jsonArray)
+            document.getElementById("js").innerHTML = jsArray
+            document.getElementById("jshome").innerHTML = jsArray[1]
+
+            var conlist =''
+            for (i=0;i<jsArray.length;i++)     
+            {
+                //alert(jsArray{i})
+                conlist = conlist + (i+1) +'. '+ jsArray[i] + '<br>'
+            }      
+            document.getElementById("conlist").innerHTML = conlist 
+         }
+    </script>
+</head>
+<body>
+    <h1>Comparision from json array to javascript array</h1>
+    <h2>Json Array:
+        <span id="json" ></span>
+
+    </h2>
+    <h2>Javascript Array :
+        <span id="js"></span>
+    </h2>
+    <h3>My second home :
+        <span style="color: green; font-weight: bold;" id="jshome"></span> 
+    </h3>
+    <h3>
+        List of country : <br> <span style="color: blue;font-weight: bold;" id="conlist"></span>
+        
+    </h3>
+</body>
+</html>

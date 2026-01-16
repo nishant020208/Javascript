@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <script>
+        function add()
+        {
+            var x = document.getElementById("1num").value
+            var y = document.getElementById("2num").value
+            var z = parseInt(x)+ parseInt(y)
+        //alert("ADDITION OF "+ x +" and "+ y +" IS : " + z)
+        //console.log("THE ADDITION IS :",z)
+        document.getElementById("mydiv").innerHTML = z
+        }  
+        </script>
+    <title>ADDITION OF NUMBERS</title>
+</head>
+<body>
+    ENTER A 1 NUMBER : <input type="text" id="1num">
+   
+    ENTER A 2 NUMBER : <input type="text" id="2num">
+    <input type="button" value="ADD" onclick="add()">
+    <br><br>
+    <div id="mydiv" style="color: cadetblue; font-size: 150px;"></div>
+</body>
+</html>

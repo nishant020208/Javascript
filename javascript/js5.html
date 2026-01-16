@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <script>
+    function a(){
+        var f = document.getElementById("f").value
+        var s = document.getElementById("s").value
+        var l = document.getElementById("l").value
+        var full =f+"." +s+"." + l
+        document.getElementById("mydiv").value = full
+        
+    }
+    </script>
+    <title>javascript_code</title>
+</head>
+<body>
+    ENTER YOUR FIRST NAME: <input type="text" id="f">
+    <br>
+    ENTER YOUR SECOND NAME: <input type="text" id="s">
+    <br>
+    ENTER YOUR LAST NAME: <input type="text" id="l">
+    <br>
+
+    <input type="button" value="your name" onclick="a()">
+    <br>
+    <input type="text" id="mydiv">
+    </body>
+ </html>   
